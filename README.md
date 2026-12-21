@@ -21,4 +21,4 @@
 ---
 
 ### Links
-- **Portfolio & Case Studies:** [portfolio-hub.pawel-klosek.workers.dev](https://pawelklosek.me/)
+- **Portfolio & Case Studies:** [https://pawelklosek.me/](https://pawelklosek.me/)
